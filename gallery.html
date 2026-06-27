@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Listings | Reeves Team — Coastal Alabama Real Estate</title>
+  <meta name="description" content="Browse beach homes, gulf-front condos and coastal listings across Gulf Shores, Orange Beach, Foley and Baldwin County with the Reeves Team." />
+  <meta name="theme-color" content="#16384a" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" class="logo" aria-label="Reeves Team Coastal Alabama Real Estate — home">
+          <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
+            <rect width="48" height="48" rx="11" fill="#16384a"/>
+            <circle cx="24" cy="18" r="7" fill="#ff7a5c"/>
+            <g fill="none" stroke="#d4eef8" stroke-width="2.4" stroke-linecap="round"><path d="M6 33 q4 -3.5 8 0 t8 0 t8 0 t8 0"/><path d="M6 39 q4 -3.5 8 0 t8 0 t8 0 t8 0"/></g>
+          </svg>
+          <span class="logo__name">Reeves Team<small>Coastal Alabama Real Estate</small></span>
+        </a>
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__links">
+            <li><a class="nav__link" href="index.html">Home</a></li>
+            <li><a class="nav__link" href="about.html">About</a></li>
+            <li><a class="nav__link" href="services.html">Buy &amp; Sell</a></li>
+            <li><a class="nav__link" href="gallery.html">Listings</a></li>
+            <li><a class="nav__link" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="nav__actions">
+            <a href="tel:+12514908402" class="nav__phone" aria-label="Call (251) 490-8402">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+              (251) 490-8402
+            </a>
+            <a href="contact.html" class="btn">Contact the Team</a>
+          </div>
+        </div>
+        <button class="nav__toggle" aria-label="Toggle menu" aria-controls="nav-menu" aria-expanded="false"><span></span></button>
+      </nav>
+    </div>
+  </header>
+  <div class="nav-scrim" aria-hidden="true"></div>
+
+  <main id="main">
+    <section class="pagehero">
+      <div class="container pagehero__inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Listings</span></nav>
+        <h1>Coastal homes &amp; condos for sale</h1>
+        <p>Browse what's on the market, then reach out and we'll set up a tour — in person or by video.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters reveal" role="group" aria-label="Filter listings">
+          <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" data-filter="condo" aria-pressed="false">Condos</button>
+          <button class="filter" data-filter="beach" aria-pressed="false">Beach Homes</button>
+          <button class="filter" data-filter="home" aria-pressed="false">Homes</button>
+          <button class="filter" data-filter="sold" aria-pressed="false">Sold</button>
+        </div>
+
+        <!-- SAMPLE listings — replace with real MLS/IDX inventory before launch. -->
+        <div class="properties reveal">
+          <article class="property" data-cat="condo">
+            <div class="property__media p-1"><span class="property__badge property__badge--condo">Condo</span></div>
+            <div class="property__body"><div class="property__price">$649,000</div><div class="property__addr">Gulf-front condo · Orange Beach, AL</div><div class="property__meta"><span>2 bd</span><span>2 ba</span><span>Gulf view</span></div></div>
+          </article>
+          <article class="property" data-cat="beach">
+            <div class="property__media p-3"><span class="property__badge">Beach Home</span></div>
+            <div class="property__body"><div class="property__price">$789,000</div><div class="property__addr">Beach cottage · Gulf Shores, AL</div><div class="property__meta"><span>4 bd</span><span>3 ba</span><span>Steps to sand</span></div></div>
+          </article>
+          <article class="property" data-cat="home">
+            <div class="property__media p-5"><span class="property__badge">Home</span></div>
+            <div class="property__body"><div class="property__price">$415,000</div><div class="property__addr">Family home · Foley, AL</div><div class="property__meta"><span>4 bd</span><span>2.5 ba</span><span>2,300 sqft</span></div></div>
+          </article>
+          <article class="property" data-cat="condo">
+            <div class="property__media p-2"><span class="property__badge property__badge--condo">Condo</span></div>
+            <div class="property__body"><div class="property__price">$429,000</div><div class="property__addr">Beachside condo · Gulf Shores, AL</div><div class="property__meta"><span>1 bd</span><span>1 ba</span><span>Rental-ready</span></div></div>
+          </article>
+          <article class="property" data-cat="home">
+            <div class="property__media p-6"><span class="property__badge">Home</span></div>
+            <div class="property__body"><div class="property__price">$535,000</div><div class="property__addr">Bayside home · Fairhope, AL</div><div class="property__meta"><span>4 bd</span><span>3 ba</span><span>2,900 sqft</span></div></div>
+          </article>
+          <article class="property" data-cat="beach">
+            <div class="property__media p-4"><span class="property__badge">Beach Home</span></div>
+            <div class="property__body"><div class="property__price">$1,150,000</div><div class="property__addr">Gulf-view home · Orange Beach, AL</div><div class="property__meta"><span>5 bd</span><span>4 ba</span><span>Pool</span></div></div>
+          </article>
+          <article class="property" data-cat="condo">
+            <div class="property__media p-1"><span class="property__badge property__badge--condo">Condo</span></div>
+            <div class="property__body"><div class="property__price">$385,000</div><div class="property__addr">Bayfront condo · Daphne, AL</div><div class="property__meta"><span>2 bd</span><span>2 ba</span><span>Bay view</span></div></div>
+          </article>
+          <article class="property" data-cat="sold">
+            <div class="property__media p-3"><span class="property__badge property__badge--sold">Sold</span></div>
+            <div class="property__body"><div class="property__price">$712,000</div><div class="property__addr">Beach home · Gulf Shores, AL</div><div class="property__meta"><span>4 bd</span><span>3 ba</span><span>Sold in 9 days</span></div></div>
+          </article>
+          <article class="property" data-cat="sold">
+            <div class="property__media p-5"><span class="property__badge property__badge--sold">Sold</span></div>
+            <div class="property__body"><div class="property__price">$498,000</div><div class="property__addr">Gulf-front condo · Orange Beach, AL</div><div class="property__meta"><span>2 bd</span><span>2 ba</span><span>Over asking</span></div></div>
+          </article>
+        </div>
+        <p class="text-center mt-2 muted">Sample listings shown. For current Gulf Coast inventory — including off-market opportunities — <a href="contact.html" style="color:var(--coral-700);font-weight:700">contact the team</a>.</p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="container cta__inner">
+        <div class="reveal">
+          <h2>Don't see the one yet?</h2>
+          <p>Tell us your must-haves and budget, and we'll send you matches the moment they list.</p>
+        </div>
+        <div class="hero__actions reveal" data-delay="1">
+          <a href="contact.html" class="btn btn--lg">Start Your Search</a>
+          <a href="tel:+12514908402" class="btn btn--ghost-light btn--lg">Call (251) 490-8402</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a href="index.html" class="logo" aria-label="Reeves Team Coastal Alabama Real Estate — home">
+            <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
+              <rect width="48" height="48" rx="11" fill="#1f4d63"/>
+              <circle cx="24" cy="18" r="7" fill="#ff7a5c"/>
+              <g fill="none" stroke="#d4eef8" stroke-width="2.4" stroke-linecap="round"><path d="M6 33 q4 -3.5 8 0 t8 0 t8 0 t8 0"/><path d="M6 39 q4 -3.5 8 0 t8 0 t8 0 t8 0"/></g>
+            </svg>
+            <span class="logo__name">Reeves Team<small>Coastal Alabama Real Estate</small></span>
+          </a>
+          <p>Your local team for beach homes, condos and coastal living across the Alabama Gulf Coast.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Buy &amp; Sell</a></li>
+            <li><a href="gallery.html">Listings</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in Touch</h4>
+          <ul class="footer__contact">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><a href="tel:+12514908402">(251) 490-8402</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Gulf Shores · Orange Beach · Baldwin County</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg><span>By appointment · 7 days a week</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span id="year">2026</span> Reeves Team · Coastal Alabama Real Estate. All rights reserved.</span>
+        <span>Equal Housing Opportunity</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><polyline points="18 15 12 9 6 15"/></svg></button>
+  <nav class="callbar" aria-label="Quick actions">
+    <a href="tel:+12514908402"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>Call</a>
+    <a href="contact.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>Contact</a>
+  </nav>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Reeves Team Coastal Alabama Real Estate">
+  <rect width="48" height="48" rx="11" fill="#16384a"/>
+  <circle cx="24" cy="18" r="7" fill="#ff7a5c"/>
+  <g fill="none" stroke="#d4eef8" stroke-width="2.4" stroke-linecap="round">
+    <path d="M6 33 q4 -3.5 8 0 t8 0 t8 0 t8 0"/>
+    <path d="M6 39 q4 -3.5 8 0 t8 0 t8 0 t8 0"/>
+  </g>
+</svg>

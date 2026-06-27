@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Reeves Team — Coastal Alabama Real Estate</title>
+  <meta name="description" content="Contact the Reeves Team to buy, sell or get a free valuation on coastal property in Gulf Shores, Orange Beach, Foley and Baldwin County. Call (251) 490-8402." />
+  <meta name="theme-color" content="#16384a" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" class="logo" aria-label="Reeves Team Coastal Alabama Real Estate — home">
+          <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
+            <rect width="48" height="48" rx="11" fill="#16384a"/>
+            <circle cx="24" cy="18" r="7" fill="#ff7a5c"/>
+            <g fill="none" stroke="#d4eef8" stroke-width="2.4" stroke-linecap="round"><path d="M6 33 q4 -3.5 8 0 t8 0 t8 0 t8 0"/><path d="M6 39 q4 -3.5 8 0 t8 0 t8 0 t8 0"/></g>
+          </svg>
+          <span class="logo__name">Reeves Team<small>Coastal Alabama Real Estate</small></span>
+        </a>
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__links">
+            <li><a class="nav__link" href="index.html">Home</a></li>
+            <li><a class="nav__link" href="about.html">About</a></li>
+            <li><a class="nav__link" href="services.html">Buy &amp; Sell</a></li>
+            <li><a class="nav__link" href="gallery.html">Listings</a></li>
+            <li><a class="nav__link" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="nav__actions">
+            <a href="tel:+12514908402" class="nav__phone" aria-label="Call (251) 490-8402">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+              (251) 490-8402
+            </a>
+            <a href="contact.html" class="btn">Contact the Team</a>
+          </div>
+        </div>
+        <button class="nav__toggle" aria-label="Toggle menu" aria-controls="nav-menu" aria-expanded="false"><span></span></button>
+      </nav>
+    </div>
+  </header>
+  <div class="nav-scrim" aria-hidden="true"></div>
+
+  <main id="main">
+    <section class="pagehero">
+      <div class="container pagehero__inner">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Contact</span></nav>
+        <h1>Let's talk coast</h1>
+        <p>Buying, selling or just exploring — reach out and the Reeves Team will get right back to you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split split--wide-left" style="align-items:start">
+
+        <!-- FORM -->
+        <div class="reveal">
+          <span class="eyebrow">Get in Touch</span>
+          <h2 style="margin-top:1rem">Tell us how we can help</h2>
+          <p class="muted">Share a few details and we'll follow up by phone or email — usually within a day. Selling? Ask for your free property valuation.</p>
+
+          <div class="form__success" id="form-success" role="status">
+            <strong>Thank you — message received.</strong><br>
+            The Reeves Team will reach out soon. Want to talk now? Call <a href="tel:+12514908402" style="color:var(--coral-700);text-decoration:underline">(251) 490-8402</a>.
+          </div>
+
+          <form class="form" id="lead-form" novalidate>
+            <div class="form__row">
+              <div class="field" data-validate>
+                <label for="name">Name <span class="req">*</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" />
+                <span class="field__error" aria-live="polite"></span>
+              </div>
+              <div class="field" data-validate>
+                <label for="phone">Phone <span class="req">*</span></label>
+                <input id="phone" name="phone" type="tel" data-type="phone" autocomplete="tel" placeholder="(251) 555-0123" />
+                <span class="field__error" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="field" data-validate>
+                <label for="email">Email <span class="req">*</span></label>
+                <input id="email" name="email" type="email" data-type="email" autocomplete="email" placeholder="you@email.com" />
+                <span class="field__error" aria-live="polite"></span>
+              </div>
+              <div class="field" data-validate>
+                <label for="intent">I'm interested in <span class="req">*</span></label>
+                <select id="intent" name="intent">
+                  <option value="">Choose one…</option>
+                  <option>Buying a coastal home</option>
+                  <option>Buying a condo</option>
+                  <option>A second home / investment</option>
+                  <option>Selling my property</option>
+                  <option>A free valuation</option>
+                  <option>Just have questions</option>
+                </select>
+                <span class="field__error" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Details</label>
+              <textarea id="message" name="message" placeholder="Area, budget, beds/baths, timeline — or the address of a property you'd like valued…"></textarea>
+            </div>
+            <button type="submit" class="btn btn--lg">Send Message</button>
+            <p class="muted" style="font-size:.84rem">By submitting, you agree to be contacted about your request. We never share your info.</p>
+          </form>
+        </div>
+
+        <!-- DETAILS -->
+        <div class="reveal" data-delay="1">
+          <div class="duo__card" style="margin-bottom:1.2rem">
+            <h3 style="font-size:1.4rem">Call or Text</h3>
+            <p><a href="tel:+12514908402" style="font-family:var(--ff-display);font-size:1.6rem;color:var(--coral-700)">(251) 490-8402</a></p>
+            <p class="muted">The fastest way to reach the team. We work the coast seven days a week.</p>
+          </div>
+          <div class="duo__card" style="margin-bottom:1.2rem">
+            <h3 style="font-size:1.4rem">Service Area</h3>
+            <p class="muted">Gulf Shores, Orange Beach, Foley, Fairhope, Daphne and the rest of Baldwin County's Gulf Coast.</p>
+          </div>
+          <div class="duo__card" style="margin-bottom:1.2rem">
+            <h3 style="font-size:1.4rem">Out of State?</h3>
+            <p class="muted">No problem — we do virtual tours, video walkthroughs and remote closings all the time. We'll be your eyes on the ground.</p>
+          </div>
+          <div class="area__map">
+            <iframe title="Reeves Team service area — Gulf Shores, Alabama"
+              src="https://www.google.com/maps?q=Gulf%20Shores,%20Alabama&output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--sand">
+      <div class="container" style="max-width:820px">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow eyebrow--center">Good to Know</span>
+          <h2 style="margin-top:1rem">Frequently asked questions</h2>
+        </div>
+        <div class="faq reveal">
+          <div class="faq__item">
+            <button class="faq__q" type="button">Can you help if I live out of state? <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+            <div class="faq__a"><p>Definitely — most of our buyers are out of state. We do video tours, virtual showings and remote closings, and we're your local eyes and ears the whole way.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" type="button">Do you help with rental-income / investment condos? <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+            <div class="faq__a"><p>Yes. We'll walk you through rental programs, HOA fees and realistic income so you know what a coastal condo actually nets — not just the brochure numbers.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" type="button">Is a valuation free? <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+            <div class="faq__a"><p>Yes — free and no obligation. We'll give you an honest read on what your coastal home or condo could sell for today.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" type="button">What areas do you cover? <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+            <div class="faq__a"><p>Gulf Shores, Orange Beach, Foley, Fairhope, Daphne and the rest of Baldwin County's Gulf Coast. Not sure if we cover your spot? Just ask.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a href="index.html" class="logo" aria-label="Reeves Team Coastal Alabama Real Estate — home">
+            <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
+              <rect width="48" height="48" rx="11" fill="#1f4d63"/>
+              <circle cx="24" cy="18" r="7" fill="#ff7a5c"/>
+              <g fill="none" stroke="#d4eef8" stroke-width="2.4" stroke-linecap="round"><path d="M6 33 q4 -3.5 8 0 t8 0 t8 0 t8 0"/><path d="M6 39 q4 -3.5 8 0 t8 0 t8 0 t8 0"/></g>
+            </svg>
+            <span class="logo__name">Reeves Team<small>Coastal Alabama Real Estate</small></span>
+          </a>
+          <p>Your local team for beach homes, condos and coastal living across the Alabama Gulf Coast.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Buy &amp; Sell</a></li>
+            <li><a href="gallery.html">Listings</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in Touch</h4>
+          <ul class="footer__contact">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><a href="tel:+12514908402">(251) 490-8402</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Gulf Shores · Orange Beach · Baldwin County</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg><span>By appointment · 7 days a week</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span id="year">2026</span> Reeves Team · Coastal Alabama Real Estate. All rights reserved.</span>
+        <span>Equal Housing Opportunity</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><polyline points="18 15 12 9 6 15"/></svg></button>
+  <nav class="callbar" aria-label="Quick actions">
+    <a href="tel:+12514908402"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>Call</a>
+    <a href="#lead-form"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>Message</a>
+  </nav>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
